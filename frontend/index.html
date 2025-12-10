@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Biblioteca digital</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <h1>Biblioteca digital</h1>
+  </header>
+
+  <main>
+    <!-- LIBROS -->
+    <section class="card">
+      <h2>Registrar libro</h2>
+      <form id="formLibro">
+        <label>
+          Título
+          <input type="text" id="titulo" required>
+        </label>
+
+        <label>
+          Autor
+          <input type="text" id="autor" required>
+        </label>
+
+        <label>
+          Categoría
+          <input type="text" id="categoria" required>
+        </label>
+
+        <label>
+          Año publicación
+          <input type="number" id="anio" required>
+        </label>
+
+        <label>
+          Stock total
+          <input type="number" id="stock" required>
+        </label>
+
+        <button type="submit">Guardar libro</button>
+      </form>
+      <p id="mensajeLibros"></p>
+    </section>
+
+    <section class="card">
+      <h2>Listado de libros</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Título</th>
+            <th>Autor</th>
+            <th>Categoría</th>
+            <th>Año</th>
+            <th>Stock disp</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+        <tbody id="tablaLibros"></tbody>
+      </table>
+    </section>
+
+    <!-- USUARIOS -->
+    <section class="card">
+      <h2>Registrar usuario</h2>
+      <form id="formUsuario">
+        <label>
+          Nombre
+          <input type="text" id="nombreUsuario" required>
+        </label>
+
+        <label>
+          Apellido
+          <input type="text" id="apellidoUsuario" required>
+        </label>
+
+        <label>
+          Correo
+          <input type="email" id="correoUsuario" required>
+        </label>
+
+        <label>
+          Tipo de usuario
+          <input type="text" id="tipoUsuario" placeholder="estudiante, docente..." required>
+        </label>
+
+        <label>
+          Estado
+          <input type="text" id="estadoUsuario" placeholder="activo, inactivo" required>
+        </label>
+
+        <button type="submit">Guardar usuario</button>
+      </form>
+      <p id="mensajeUsuarios"></p>
+    </section>
+
+    <section class="card">
+      <h2>Listado de usuarios</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Nombre</th>
+            <th>Apellido</th>
+            <th>Correo</th>
+            <th>Tipo</th>
+            <th>Estado</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+        <tbody id="tablaUsuarios"></tbody>
+      </table>
+    </section>
+
+    <!-- RESERVAS -->
+    <section class="card">
+      <h2>Registrar reserva</h2>
+      <form id="formReserva">
+        <label>
+          Usuario
+          <select id="usuarioReserva" required></select>
+        </label>
+
+        <label>
+          Libro
+          <select id="libroReserva" required></select>
+        </label>
+
+        <label>
+          Fecha reserva
+          <input type="date" id="fechaReserva" required>
+        </label>
+
+        <label>
+          Fecha expiración
+          <input type="date" id="fechaExpiracion" required>
+        </label>
+
+        <label>
+          Estado reserva
+          <input type="text" id="estadoReserva" placeholder="pendiente, confirmada..." required>
+        </label>
+
+        <button type="submit">Guardar reserva</button>
+      </form>
+      <p id="mensajeReservas"></p>
+    </section>
+
+    <section class="card">
+      <h2>Listado de reservas</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Usuario</th>
+            <th>Libro</th>
+            <th>Fecha reserva</th>
+            <th>Fecha expiración</th>
+            <th>Estado</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+        <tbody id="tablaReservas"></tbody>
+      </table>
+    </section>
+
+    <!-- HISTORIAL DE PRÉSTAMOS -->
+    <section class="card">
+      <h2>Registrar préstamo</h2>
+      <form id="formPrestamo">
+        <label>
+          Usuario
+          <select id="usuarioPrestamo" required></select>
+        </label>
+
+        <label>
+          Libro
+          <select id="libroPrestamo" required></select>
+        </label>
+
+        <label>
+          Fecha préstamo
+          <input type="date" id="fechaPrestamo" required>
+        </label>
+
+        <label>
+          Fecha devolución prevista
+          <input type="date" id="fechaDevPrevista" required>
+        </label>
+
+        <label>
+          Fecha devolución real
+          <input type="date" id="fechaDevReal">
+        </label>
+
+        <label>
+          Estado préstamo
+          <input type="text" id="estadoPrestamo" placeholder="en_curso, devuelto..." required>
+        </label>
+
+        <button type="submit">Guardar préstamo</button>
+      </form>
+      <p id="mensajePrestamos"></p>
+    </section>
+
+    <section class="card">
+      <h2>Historial de préstamos</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Usuario</th>
+            <th>Libro</th>
+            <th>Fecha préstamo</th>
+            <th>Devolución prevista</th>
+            <th>Devolución real</th>
+            <th>Estado</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+        <tbody id="tablaPrestamos"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="js/scripts.js"></script>
+</body>
+</html>
